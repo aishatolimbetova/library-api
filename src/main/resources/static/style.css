@@ -1,0 +1,11 @@
+body { background: #f4f6fb; }
+.hero { background: linear-gradient(135deg, #4f46e5, #9333ea); color: #fff; padding: 28px 0 20px; }
+.hero h1 { font-weight: 700; margin: 0; }
+.nav-pills .nav-link { color: #fff; border-radius: 20px; margin-right: 6px; }
+.nav-pills .nav-link.active { background: #fff; color: #4f46e5; font-weight: 600; }
+.card-box { background: #fff; border-radius: 14px; padding: 18px; margin-bottom: 18px;
+    box-shadow: 0 4px 14px rgba(0,0,0,.07); }
+.toast-msg { position: fixed; right: 20px; bottom: 20px; padding: 12px 18px; border-radius: 10px;
+    color: #fff; display: none; z-index: 1000; max-width: 360px; }
+.toast-msg.ok { background: #16a34a; }
+.toast-msg.err { background: #dc2626; }
