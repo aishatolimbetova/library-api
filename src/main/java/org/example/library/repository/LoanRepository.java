@@ -14,7 +14,7 @@ public
 interface LoanRepository extends JpaRepository<Loan, Long>, JpaSpecificationExecutor<Loan> {
 
     @Override
-    @EntityGraph(attributePaths = {"book", "redaer"})
+    @EntityGraph(attributePaths = {"book", "reader"})
     List<Loan> findAll(Specification<Loan> spec);
 
     @EntityGraph(attributePaths = {"book", "reader"})
