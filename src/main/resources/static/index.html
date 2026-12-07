@@ -10,12 +10,26 @@
 <body>
 <div class="hero">
     <div class="container">
-        <h1>📚 Библиотека</h1>
+        <div class="d-flex justify-content-between align-items-center flex-wrap gap-2">
+            <h1>📚 <span data-i18n="title"></span></h1>
+            <div class="d-flex align-items-center gap-2">
+                <select id="theme" class="form-select form-select-sm header-select" aria-label="Theme">
+                    <option value="light" data-i18n="theme_light"></option>
+                    <option value="dark" data-i18n="theme_dark"></option>
+                    <option value="bw" data-i18n="theme_bw"></option>
+                </select>
+                <select id="lang" class="form-select form-select-sm header-select" aria-label="Language">
+                    <option value="ru">Русский</option>
+                    <option value="kk">Қазақша</option>
+                    <option value="en">English</option>
+                </select>
+            </div>
+        </div>
         <ul class="nav nav-pills mt-3" id="nav">
-            <li class="nav-item"><a class="nav-link" href="#" data-tab="books">Книги</a></li>
-            <li class="nav-item"><a class="nav-link" href="#" data-tab="authors">Авторы</a></li>
-            <li class="nav-item"><a class="nav-link" href="#" data-tab="readers">Читатели</a></li>
-            <li class="nav-item"><a class="nav-link" href="#" data-tab="loans">Выдачи</a></li>
+            <li class="nav-item"><a class="nav-link" href="#" data-tab="books" data-i18n="tab_books"></a></li>
+            <li class="nav-item"><a class="nav-link" href="#" data-tab="authors" data-i18n="tab_authors"></a></li>
+            <li class="nav-item"><a class="nav-link" href="#" data-tab="readers" data-i18n="tab_readers"></a></li>
+            <li class="nav-item"><a class="nav-link" href="#" data-tab="loans" data-i18n="tab_loans"></a></li>
             <li class="nav-item ms-auto"><a class="nav-link" href="/swagger-ui.html" target="_blank">Swagger</a></li>
         </ul>
     </div>
