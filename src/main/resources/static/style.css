@@ -188,3 +188,42 @@ body {
 .toast-msg.err { background: #b3372f; }
 [data-theme="bw"] .toast-msg.ok { background: #000; }
 [data-theme="bw"] .toast-msg.err { background: #fff; color: #000; border: 2px solid #000; }
+
+/* ===== Новые элементы ===== */
+.cell-sub { display: block; color: var(--muted); font-size: 0.85rem; margin-top: 2px; }
+
+.stock { display: flex; align-items: center; gap: 12px; white-space: nowrap; }
+.progress-bar-mini { width: 120px; height: 5px; border-radius: 5px; background: var(--line); overflow: hidden; }
+.progress-bar-mini i { display: block; height: 100%; background: var(--accent-soft); }
+
+.badge-status { display: inline-block; padding: 4px 12px; border-radius: 999px; font-size: 0.85rem; font-weight: 600; }
+.badge-status.ok { color: #198754; background: rgba(25, 135, 84, 0.14); }
+.badge-status.warn { color: #b7791f; background: rgba(214, 158, 46, 0.18); }
+.badge-status.danger { color: #d63b3b; background: rgba(214, 59, 59, 0.15); }
+[data-theme="bw"] .badge-status { color: #000; background: #fff; border: 1px solid #000; }
+
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+.seg button { background: transparent; color: var(--ink); border: 0; padding: 8px 16px; cursor: pointer; font: inherit; }
+.seg button + button { border-left: 1px solid var(--line); }
+.seg button:hover { background: var(--row-hover); }
+.seg button.active { background: var(--accent); color: #fff; font-weight: 600; }
+
+.stat-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin-bottom: 20px; }
+.stat-grid .card-box { margin-bottom: 0; }
+.stat-value { font-size: 2.2rem; font-weight: 700; color: var(--heading); }
+.stat-label { color: var(--muted); }
+
+.modal-backdrop {
+    position: fixed; inset: 0; background: rgba(0, 0, 0, 0.55);
+    display: flex; align-items: center; justify-content: center; padding: 20px; z-index: 2000;
+}
+.modal-backdrop[hidden] { display: none; }
+.modal-box {
+    background: var(--card); color: var(--ink); border: var(--card-border);
+    border-radius: 14px; box-shadow: var(--shadow); width: 100%; max-width: 480px; padding: 24px;
+}
+.modal-box h4 { font-family: Georgia, "Times New Roman", serif; color: var(--heading); margin-bottom: 16px; }
+.modal-box .field { display: block; margin-bottom: 12px; }
+.modal-box .field span { display: block; color: var(--muted); font-size: 0.85rem; margin-bottom: 4px; }
+.modal-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 18px; }
+.page-sub { color: var(--muted); margin: -4px 0 18px; }
